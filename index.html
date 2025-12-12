@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frase e Imagem ao Clicar</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 60px;
+            background: #f2f2f2;
+        }
+
+        /* Botão */
+        #botao-gato {
+            border: none;
+            background: none;
+            cursor: pointer;
+        }
+
+        #botao-gato img {
+            width: 150px;
+            border-radius: 12px;
+        }
+
+        #frase {
+            margin-top: 20px;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        #imagem {
+            margin-top: 20px;
+            max-width: 300px;
+            display: none;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Clique no gatinho 👇</h1>
+
+    <!-- BOTÃO COM SUA IMAGEM -->
+    <button id="botao-gato" onclick="mostrarConteudo()">
+        <img src="https://i.ytimg.com/vi/H4JMASOYqJs/maxresdefault.jpg" alt="gatinho fofo">
+    </button>
+
+    <p id="frase"></p>
+
+    <img id="imagem" src="" alt="Imagem">
+
+    <script>
+        function mostrarConteudo() {
+            // Mostrar frase
+            document.getElementById("frase").innerText =
+                "Agora vai tomar no meio do seu cu!!!";
+
+            // Mostrar imagem extra
+            let img = document.getElementById("imagem");
+            img.src = "https://i.pinimg.com/736x/e6/9a/ca/e69acae1176c249d95dcea23f85381c9.jpg";
+            img.style.display = "block";
+        }
+    </script>
+
+</body>
+</html>
